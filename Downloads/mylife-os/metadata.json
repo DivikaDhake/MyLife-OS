@@ -1,0 +1,6 @@
+{
+  "name": "MyLife OS",
+  "description": "A production-ready SaaS web application foundation for personal and professional life management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
