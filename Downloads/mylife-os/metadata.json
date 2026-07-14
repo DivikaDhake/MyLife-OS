@@ -1,6 +1,6 @@
 {
   "name": "MyLife OS",
-  "description": "A production-ready SaaS web application foundation for personal and professional life management.",
+  "description": "A premium personal operating system and productivity dashboard inspired by Apple, Notion, Arc, and Linear.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
